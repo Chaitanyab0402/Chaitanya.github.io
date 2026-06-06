@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Published Work | Chaitanya Bhardwaj</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span>CB</span><strong>Chaitanya Bhardwaj</strong></a>
+    <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false">Menu</button>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="introduction.html">Introduction</a>
+      <a href="cv.html">CV</a>
+      <a href="projects.html">Projects</a>
+      <a href="published.html" aria-current="page">Published Work</a>
+      <a href="blog.html">Blog</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div>
+        <p class="eyebrow">Published Work</p>
+        <h1>Articles, reports, and policy briefs.</h1>
+      </div>
+      <p>A living archive for published writing and research links.</p>
+    </section>
+
+    <section class="section editor-layout">
+      <form class="editor-panel" data-entry-form="published">
+        <h2>Add Published Link</h2>
+        <label>
+          Title
+          <input name="title" type="text" placeholder="Article or paper title" required>
+        </label>
+        <label>
+          Outlet
+          <input name="meta" type="text" placeholder="Journal, newsletter, institution" required>
+        </label>
+        <label>
+          Link
+          <input name="url" type="url" placeholder="https://example.com">
+        </label>
+        <label>
+          Summary
+          <textarea name="summary" rows="4" placeholder="One or two lines about the work" required></textarea>
+        </label>
+        <div class="form-actions">
+          <button class="button primary" type="submit">Add Link</button>
+          <button class="button secondary" type="button" data-export="published">Export JSON</button>
+        </div>
+      </form>
+
+      <div>
+        <div class="entry-list" data-entry-list="published">
+          <article class="entry-card">
+            <span class="date">Opticast: Newsletter by Optima</span>
+            <h2>Why India's Economy Refuses to Fit Any Label?</h2>
+            <p>Analysis of India's heterodox economic trajectory, examining contradictions in growth patterns, informality, and structural transformation.</p>
+          </article>
+          <article class="entry-card">
+            <span class="date">Optima: The Annual Economic Outlook, 13th Ed.</span>
+            <h2>Used Cars Market in India: Akerlof's Market for Lemons Framework</h2>
+            <p>Applied Akerlof's information asymmetry model to the Indian used car market, analyzing adverse selection, pricing, and consumer trust.</p>
+          </article>
+          <article class="entry-card">
+            <span class="date">NITI TANTRA</span>
+            <h2>Establishing 5 Centres of Excellence for Skilling</h2>
+            <p>Policy brief recommending a structured framework for skilling infrastructure across India.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>New Delhi, India</p>
+    <a href="mailto:Chaitanyab0402@gmail.com">Chaitanyab0402@gmail.com</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

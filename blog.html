@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog | Chaitanya Bhardwaj</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span>CB</span><strong>Chaitanya Bhardwaj</strong></a>
+    <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false">Menu</button>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="introduction.html">Introduction</a>
+      <a href="cv.html">CV</a>
+      <a href="projects.html">Projects</a>
+      <a href="published.html">Published Work</a>
+      <a href="blog.html" aria-current="page">Blog</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div>
+        <p class="eyebrow">Blog</p>
+        <h1>Notes on economics, public policy, and research practice.</h1>
+      </div>
+      <p>A place for essays, reading notes, research reflections, and drafts for future publication.</p>
+    </section>
+
+    <section class="section editor-layout">
+      <form class="editor-panel" data-entry-form="blog">
+        <h2>Add Blog Draft</h2>
+        <label>
+          Title
+          <input name="title" type="text" placeholder="Post title" required>
+        </label>
+        <label>
+          Category
+          <input name="meta" type="text" placeholder="Economics, policy, methods" required>
+        </label>
+        <label>
+          Link
+          <input name="url" type="url" placeholder="https://example.com">
+        </label>
+        <label>
+          Excerpt
+          <textarea name="summary" rows="4" placeholder="Short excerpt or thesis" required></textarea>
+        </label>
+        <div class="form-actions">
+          <button class="button primary" type="submit">Add Draft</button>
+          <button class="button secondary" type="button" data-export="blog">Export JSON</button>
+        </div>
+      </form>
+
+      <div class="entry-list" data-entry-list="blog">
+        <article class="entry-card featured">
+          <span class="date">Research Note</span>
+          <h2>What makes a budget promise implementable?</h2>
+          <p>A draft space for thinking through institutions, financing, timelines, and the administrative details that turn a policy announcement into a working program.</p>
+        </article>
+        <article class="entry-card">
+          <span class="date">Economics Essay</span>
+          <h2>Informality as structure, not exception</h2>
+          <p>Notes on how informality complicates growth narratives, labor markets, and the labels often used to describe India's economic trajectory.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>New Delhi, India</p>
+    <a href="mailto:Chaitanyab0402@gmail.com">Chaitanyab0402@gmail.com</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
